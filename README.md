@@ -2,7 +2,7 @@
 
 An interactive web-based **Roblox Rich Text** generator and live bus preview tool built specifically for **Croydon Plus / Pro** players. Design authentic TfL, London, or custom bus destination blinds, preview them directly on a Croycoach double-decker front, and copy valid Rich Text snippets straight into the game.
 
-🔗 **Live Website:** `https://github.io` *(Update this link once GitHub Pages finishes deploying)*
+🔗 **Live Website:** `https://gdcompany-1.github.io/croydon-blind-customizer/` *(Update this link once GitHub Pages finishes deploying)*
 
 ---
 
