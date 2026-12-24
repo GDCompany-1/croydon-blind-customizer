@@ -28,5 +28,6 @@ An interactive web-based **Roblox Rich Text** generator and live bus preview too
 
 ## 👤 Credits
 
-* **Created by:** [KMB_LoverHi](https://roblox.com) (Roblox)
-* Built for the **Croydon** bus community.
+* **Website & Tool Created by:** [KMB_LoverHi](https://roblox.com) (Roblox)
+* **Bus Front Image (`VolvoBZLDD.png`):** Captured and edited from the official [BZL Reveal (Croydon Christmas Event)](https://www.youtube.com/watch?v=vYVwa1_ZPnY&t=16s) video.
+* Built for the **Croydon** Roblox bus community.
